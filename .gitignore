@@ -1,0 +1,17 @@
+node_modules/
+.env
+.venv
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.DS_Store
+.env.local
+*.log
+.idea/
+.vscode/
+*.sqlite
+hospital_assessment.db
